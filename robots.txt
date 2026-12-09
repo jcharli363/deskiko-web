@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://deskiko.com/sitemap.xml
