@@ -5,13 +5,13 @@
   var btn = document.querySelector('.desk-toggle');
   var tiles = [].slice.call(desk.querySelectorAll('.tile'));
   // Group origins (left, top in %), matching .panel.p0..p3 in the CSS.
-  var origins = [[4, 6], [54, 6], [4, 50], [54, 50]];
+  var origins = [[3, 9], [27.5, 9], [52, 9], [76.5, 9]];
   function place(ordered) {
     tiles.forEach(function (t) {
       var g = +t.dataset.g, k = +t.dataset.k;
       if (ordered) {
-        t.style.left = (origins[g][0] + 2.5 + k * 13) + '%';
-        t.style.top = (origins[g][1] + 12) + '%';
+        t.style.left = (origins[g][0] + 1.6 + (k % 3) * 6.6) + '%';
+        t.style.top = (origins[g][1] + 14 + Math.floor(k / 3) * 26) + '%';
       } else {
         t.style.left = t.dataset.x + '%';
         t.style.top = t.dataset.y + '%';
