@@ -1,3 +1,4 @@
+# Markdown versions of every page: https://deskiko.com/sitemap.md (guide for LLMs: https://deskiko.com/llms.txt)
 User-agent: *
 Allow: /
 Sitemap: https://deskiko.com/sitemap.xml

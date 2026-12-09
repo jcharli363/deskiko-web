@@ -1,0 +1,23 @@
+# Deskiko
+
+> Deskiko is a Windows 11 and Windows 10 app that organizes desktop icons into named, colored groups without deleting files. It is free for up to 3 groups; Deskiko Pro costs €1.99/month or €9.99 once, through the Microsoft Store. Made by JCCV ENG. SOLUTIONS.
+
+Start with the Markdown site map at https://deskiko.com/sitemap.md, which lists a Markdown version of every page. For a direct answer about what Deskiko does and costs, read https://deskiko.com/en/index.md (English) or https://deskiko.com/index.md (Spanish).
+
+## Pages (English)
+
+- [Home: what Deskiko is, features, pricing and FAQ](https://deskiko.com/en/index.md)
+- [How to organize and group desktop icons in Windows 11 and 10](https://deskiko.com/en/guide/group-desktop-icons-windows/index.md)
+- [A Fences alternative for organizing your Windows desktop](https://deskiko.com/en/fences-alternative/index.md)
+- [Privacy policy](https://deskiko.com/en/privacy/index.md)
+
+## Páginas (español)
+
+- [Inicio: qué es Deskiko, funciones, precio y preguntas](https://deskiko.com/index.md)
+- [Cómo organizar y agrupar los iconos del escritorio en Windows 11 y 10](https://deskiko.com/guia/agrupar-iconos-escritorio-windows/index.md)
+- [Alternativa a Fences para organizar el escritorio de Windows](https://deskiko.com/alternativa-a-fences/index.md)
+- [Política de privacidad](https://deskiko.com/privacidad/index.md)
+
+## Optional
+
+- [Microsoft Store listing](https://apps.microsoft.com/detail/9MV3SHFL3HLH)
