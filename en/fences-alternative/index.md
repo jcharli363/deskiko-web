@@ -21,7 +21,7 @@ Fences, by Stardock, is the best-known desktop organizer for Windows. Deskiko is
 | Where to get it | Microsoft Store | Stardock website and Steam |
 | Interface languages | 6 (en, es, it, de, fr, pt) | See stardock.com |
 
-_Fences details come from its public information and tech press; they may change. Information checked on 9 December 2026._
+_Fences is a registered trademark of Stardock Corporation. Deskiko is not affiliated with or endorsed by Stardock. Fences details come from its public information and tech press; they may change. Information checked on 9 December 2026._
 
 ## Why choose Deskiko
 

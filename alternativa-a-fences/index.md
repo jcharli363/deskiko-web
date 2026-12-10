@@ -21,7 +21,7 @@ Fences, de Stardock, es el organizador de escritorio para Windows más conocido.
 | Dónde se descarga | Microsoft Store | Web de Stardock y Steam |
 | Idiomas de la interfaz | 6 (es, en, it, de, fr, pt) | Consulta stardock.com |
 
-_Los datos de Fences proceden de su información pública y de prensa especializada; pueden cambiar. Información comprobada el 9 de diciembre de 2026._
+_Fences es una marca registrada de Stardock Corporation. Deskiko no está afiliado a Stardock ni cuenta con su respaldo. Los datos de Fences proceden de su información pública y de prensa especializada; pueden cambiar. Información comprobada el 9 de diciembre de 2026._
 
 ## Por qué elegir Deskiko
 
